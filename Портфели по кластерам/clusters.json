@@ -1,0 +1,14 @@
+{
+  "_comment": "Составы групп A и B для отбора бумаг в портфели. Одна бумага может входить в несколько групп B.",
+  "A": {
+    "Группа 1": ["SMLT", "NVTK", "SNGS", "SNGSP", "TATN", "TRNFP", "ENPG"],
+    "Группа 2": ["ALRS", "PLZL", "AFKS", "MDMG", "CHMF", "RUAL", "BANE", "ROSN", "TATNP", "MGNT", "MTSS", "RTKM", "FEES", "IRAO", "MSNG", "UPRO"],
+    "Группа 3": ["AFLT", "BSPB", "SBERP", "T", "VTBR", "GMKN", "MTLR", "NLMK", "GAZP", "PHOR"]
+  },
+  "B": {
+    "Группа 1": ["GAZP", "RTKM", "MSNG", "CBOM", "MGNT", "BSPB", "MTLR", "TATNP", "PHOR", "TATN"],
+    "Группа 2": ["TRNFP", "GMKN", "RUAL", "IRAO", "NVTK", "RTKM", "MAGN", "PLZL", "LKOH", "TATN"],
+    "Группа 3": ["MTLR", "BANE", "BSPB", "NLMK", "AFKS", "MGNT", "ENPG", "CHMF", "ALRS", "MAGN"],
+    "Группа 4": ["OZON", "PIKK", "MDMG", "SMLT", "UPRO", "ROSN", "VTBR", "FLOT", "PLZL", "NVTK"]
+  }
+}
